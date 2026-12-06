@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-30T11:33:25Z",
+  "generated": "2026-12-06T15:28:26Z",
   "image": "base",
   "tags": {
     "15.1-aarch64": {
       "app_version": "15.1",
       "arch": "aarch64",
-      "generated": "2026-11-30T11:29:06Z",
+      "generated": "2026-12-06T15:24:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,14 +266,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -287,7 +287,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.2"
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -329,7 +329,7 @@
     "15.1-latest-aarch64": {
       "app_version": "15.1",
       "arch": "aarch64",
-      "generated": "2026-11-30T11:29:10Z",
+      "generated": "2026-12-06T15:24:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -394,7 +394,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -513,7 +513,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -534,7 +534,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -590,28 +590,28 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.2"
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -650,10 +650,10 @@
         "total": 42
       }
     },
-    "15.2.rc1-aarch64": {
-      "app_version": "15.2.rc1.20261127045649",
+    "15.2.rc2-aarch64": {
+      "app_version": "15.2.rc2.20261204184622",
       "arch": "aarch64",
-      "generated": "2026-11-30T11:29:14Z",
+      "generated": "2026-12-06T15:24:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -662,231 +662,231 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-audit-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-blocklist",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-bzip2-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-certctl",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD-3-Clause"
             ],
             "name": "FreeBSD-dhclient",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-fetch",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libbsdstat",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libcasper",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libexecinfo",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libmagic",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libucl",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-locales",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-mtree",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ncurses-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-rc",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-resolvconf",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-tcpd",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ufs-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-xz-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "Zlib"
             ],
             "name": "FreeBSD-zlib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-zstd-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
@@ -907,14 +907,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -928,7 +928,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.2"
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -967,10 +967,10 @@
         "total": 41
       }
     },
-    "15.2.rc1-latest-aarch64": {
-      "app_version": "15.2.rc1.20261127045649",
+    "15.2.rc2-latest-aarch64": {
+      "app_version": "15.2.rc2.20261204184622",
       "arch": "aarch64",
-      "generated": "2026-11-30T11:29:18Z",
+      "generated": "2026-12-06T15:24:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -979,231 +979,231 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-audit-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-blocklist",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-bzip2-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-certctl",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD-3-Clause"
             ],
             "name": "FreeBSD-dhclient",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-fetch",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libbsdstat",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libcasper",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libexecinfo",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libmagic",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libucl",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-locales",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-mtree",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ncurses-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-rc",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-resolvconf",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-tcpd",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ufs-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-xz-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "Zlib"
             ],
             "name": "FreeBSD-zlib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-zstd-lib",
-            "version": "15.2.rc1.20261127045649"
+            "version": "15.2.rc2.20261204184622"
           },
           {
             "licenses": [
@@ -1224,28 +1224,28 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.2"
+            "version": "0.1.3"
           },
           {
             "licenses": [
