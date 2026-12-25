@@ -22,9 +22,9 @@ COPY patches/fbsd14_compat.h /tmp/fbsd14_compat.h
 # the compat patch, then `pkg create` them for the final stage. Any other arch
 # leaves /tmp/packages empty and the final stage installs the stock s6 pkg.
 RUN if [ "${FREEBSD_ARCH}" != "amd64" ]; then mkdir -p /tmp/packages; exit 0; fi; \
-    pkg update && pkg install -y \
+    pkg update && pkg upgrade -y && pkg install -y \
         FreeBSD-clang FreeBSD-clibs-dev FreeBSD-toolchain FreeBSD-bmake gmake && \
-    pkg clean -ay && rm -rf /var/cache/pkg/* /var/db/pkg/repos/* && \
+    pkg clean -ay && rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite && \
     fetch -qo /tmp/ports.tar.zst \
         "https://download.freebsd.org/ports/ports/ports.tar.zst" && \
     mkdir -p /usr/ports && \
@@ -67,15 +67,19 @@ COPY root/ /
 # amd64: install the compat-patched s6 built in the builder stage.
 # aarch64 (and any non-amd64): install the stock s6 pkg (no recompile).
 COPY --from=s6-builder /tmp/packages/ /tmp/packages/
-RUN if [ "${FREEBSD_ARCH}" = "amd64" ]; then \
+RUN pkg update && \
+    pkg upgrade -y && \
+    if [ "${FREEBSD_ARCH}" = "amd64" ]; then \
         pkg add /tmp/packages/skalibs-*.pkg && \
         pkg add /tmp/packages/execline-*.pkg && \
         pkg add /tmp/packages/s6-*.pkg; \
     else \
-        pkg update && pkg install -y s6 && \
-        pkg clean -ay && rm -rf /var/cache/pkg/* /var/db/pkg/repos/*; \
+        pkg install -y s6; \
     fi && \
-    rm -rf /tmp/packages
+    rm -rf /tmp/packages && \
+    pkg clean -ay && \
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite \
+      /etc/hosts.pkgnew /etc/resolv.conf.pkgnew
 
 RUN mkdir -p /etc/cont-init.d \
     /etc/services.d \
