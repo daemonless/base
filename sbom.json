@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T14:24:03Z",
+  "generated": "2026-12-27T16:13:47Z",
   "image": "base",
   "tags": {
     "15.1-amd64": {
       "app_version": "15.1",
       "arch": "amd64",
-      "generated": "2026-12-25T14:23:26Z",
+      "generated": "2026-12-27T16:12:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -329,7 +329,7 @@
     "15.1-latest-amd64": {
       "app_version": "15.1",
       "arch": "amd64",
-      "generated": "2026-12-25T14:22:14Z",
+      "generated": "2026-12-27T16:10:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -604,7 +604,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -653,7 +653,7 @@
     "15.2-amd64": {
       "app_version": "15.2",
       "arch": "amd64",
-      "generated": "2026-12-25T14:20:57Z",
+      "generated": "2026-12-27T16:13:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -970,7 +970,7 @@
     "15.2-latest-amd64": {
       "app_version": "15.2",
       "arch": "amd64",
-      "generated": "2026-12-25T14:22:54Z",
+      "generated": "2026-12-27T16:09:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1238,7 +1238,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
