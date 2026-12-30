@@ -1,39 +1,4 @@
 #!/bin/sh
 # Handles PUID/PGID mapping, optional VIDEO_GID GPU group access, and /config permissions
-
-echo "[usermod] Setting up user bsd with PUID=${PUID} PGID=${PGID}"
-
-# Update group
-pw groupmod bsd -g "${PGID}"
-
-# Update user
-pw usermod bsd -u "${PUID}" -g "${PGID}"
-
-# Optional GPU render-node group access (e.g. VIDEO_GID=44 on FreeBSD)
-if [ -n "${VIDEO_GID:-}" ]; then
-    case "${VIDEO_GID}" in
-        *[!0-9]*)
-            echo "[usermod] Ignoring invalid VIDEO_GID=${VIDEO_GID}"
-            ;;
-        *)
-            video_group=$(awk -F: -v gid="${VIDEO_GID}" '$3 == gid { print $1; exit }' /etc/group)
-            if [ -z "${video_group}" ]; then
-                video_group="video${VIDEO_GID}"
-                if ! grep -q '^render:' /etc/group; then
-                    video_group="render"
-                fi
-                pw groupadd -n "${video_group}" -g "${VIDEO_GID}"
-            fi
-            if [ "${video_group}" != "bsd" ]; then
-                pw groupmod "${video_group}" -m bsd
-                echo "[usermod] Added bsd to group ${video_group} (gid=${VIDEO_GID})"
-            fi
-            ;;
-    esac
-fi
-
-echo "[usermod] User bsd configured (uid=$(id -u bsd), gid=$(id -g bsd), groups=$(id -Gn bsd))"
-
-# Ensure /config and /config/logs are writable
 mkdir -p /config/logs/daemonless
-chown -R bsd:bsd /config
+exec daemonless usermod
