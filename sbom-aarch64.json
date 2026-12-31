@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T17:35:20Z",
+  "generated": "2026-12-31T17:34:33Z",
   "image": "base",
   "tags": {
     "15.1-aarch64": {
       "app_version": "15.1",
       "arch": "aarch64",
-      "generated": "2026-12-30T17:31:07Z",
+      "generated": "2026-12-31T17:30:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -343,7 +343,7 @@
     "15.1-latest-aarch64": {
       "app_version": "15.1",
       "arch": "aarch64",
-      "generated": "2026-12-30T17:31:13Z",
+      "generated": "2026-12-31T17:30:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -597,7 +597,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -632,7 +632,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -681,7 +681,7 @@
     "15.2-aarch64": {
       "app_version": "15.2",
       "arch": "aarch64",
-      "generated": "2026-12-30T17:31:18Z",
+      "generated": "2026-12-31T17:30:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -928,7 +928,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1012,7 +1012,7 @@
     "15.2-latest-aarch64": {
       "app_version": "15.2",
       "arch": "aarch64",
-      "generated": "2026-12-30T17:31:23Z",
+      "generated": "2026-12-31T17:31:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1259,7 +1259,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1294,7 +1294,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
